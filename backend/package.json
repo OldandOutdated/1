@@ -1,1 +1,26 @@
-{\n  "name": "dubai-re-platform-backend",\n  "version": "0.1.0",\n  "main": "server.js",\n  "license": "MIT",\n  "scripts": {\n    "start": "node server.js",\n    "dev": "nodemon server.js"\n  },\n  "dependencies": {\n    "better-sqlite3": "^8.3.0",\n    "cors": "^2.8.5",\n    "express": "^4.18.2",\n    "nodemailer": "^6.9.1",\n    "ws": "^8.13.0",\n    "body-parser": "^1.20.2",\n    "dotenv": "^16.3.1"\n  },\n  "devDependencies": {\n    "nodemon": "^2.0.22"\n  }\n}
+{
+  "name": "dubai-re-platform-backend",
+  "version": "0.1.0",
+  "main": "server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^8.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.1",
+    "ws": "^8.13.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0",
+    "axios": "^1.4.0",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cron": "^3.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
